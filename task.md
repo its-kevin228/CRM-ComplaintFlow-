@@ -1,62 +1,70 @@
 ComplaintFlow - Plan de Projet
-Phase 1 : Configuration Initiale & Architecture
- Créer l'architecture du projet (structure des dossiers)
- Initialiser le projet frontend Next.js
- Initialiser le projet backend Spring Boot
- Configurer MongoDB et les connexions
- Définir les variables d'environnement
-Phase 2 : Modélisation des Données (Backend)
- Créer le modèle Utilisateur (User)
- Créer le modèle Client (Customer)
- Créer le modèle Plainte (Complaint)
- Créer le modèle Catégorie (Category)
- Créer le modèle Commentaire (Comment)
- Configurer les relations entre entités
-Phase 3 : Backend - Authentification & Sécurité
- Implémenter l'authentification JWT
- Créer le système de gestion des rôles (RBAC)
- Développer les endpoints de login/logout
- Implémenter les filtres de sécurité
- Configurer CORS
-Phase 4 : Backend - API Gestion des Utilisateurs
- Créer le repository Utilisateur
- Développer le service métier Utilisateur
- Créer les endpoints CRUD utilisateurs
- Implémenter l'activation/désactivation de comptes
- Ajouter la validation des données
-Phase 5 : Backend - API Gestion des Clients
- Créer le repository Client
- Développer le service métier Client
- Créer les endpoints CRUD clients
- Implémenter la récupération de l'historique des plaintes
- Ajouter la recherche et filtrage de clients
-Phase 6 : Backend - API Gestion des Plaintes
- Créer le repository Plainte
- Développer le service métier Plainte
- Créer les endpoints de création de plainte
- Implémenter l'assignation des plaintes (auto/manuelle)
- Développer la gestion des statuts
- Ajouter la gestion des commentaires et pièces jointes
- Implémenter la recherche et filtrage avancés
-Phase 7 : Backend - Système SLA
- Créer le modèle SLA par catégorie
- Développer le calcul automatique des délais
- Implémenter le système d'alertes SLA
- Créer le mécanisme d'escalade automatique
- Ajouter les endpoints de gestion SLA
-Phase 8 : Backend - Notifications
- Créer le système de notification interne
- Implémenter les notifications d'assignation
- Développer les alertes de dépassement SLA
- Ajouter les notifications de résolution
- Créer les endpoints de récupération des notifications
-Phase 9 : Backend - Statistiques & Dashboard
- Développer les statistiques globales (total plaintes)
- Créer les statistiques par statut
- Calculer le temps moyen de résolution
- Implémenter les statistiques par agent
- Développer les statistiques par catégorie
- Créer les endpoints de dashboard
+## Phase 1 : Configuration Initiale & Architecture
+- [x] Créer l'architecture du projet (structure des dossiers)
+- [ ] Initialiser le projet frontend Next.js
+- [x] Initialiser le projet backend Spring Boot
+- [x] Configurer MongoDB et les connexions
+- [x] Définir les variables d'environnement
+
+## Phase 2 : Modélisation des Données (Backend)
+- [x] Créer le modèle Utilisateur (User)
+- [x] Créer le modèle Client (Customer)
+- [x] Créer le modèle Plainte (Complaint)
+- [x] Créer le modèle Catégorie (Category)
+- [x] Créer le modèle Commentaire (Comment)
+- [x] Configurer les relations entre entités
+
+## Phase 3 : Backend - Authentification & Sécurité
+- [x] Implémenter l'authentification JWT
+- [x] Créer le système de gestion des rôles (RBAC)
+- [x] Développer les endpoints de login/logout
+- [x] Implémenter les filtres de sécurité
+- [x] Configurer CORS
+
+## Phase 4 : Backend - API Gestion des Utilisateurs
+- [x] Créer le repository Utilisateur
+- [x] Développer le service métier Utilisateur
+- [x] Créer les endpoints CRUD utilisateurs
+- [x] Implémenter l'activation/désactivation de comptes
+- [x] Ajouter la validation des données
+
+## Phase 5 : Backend - API Gestion des Clients
+- [x] Créer le repository Client
+- [x] Développer le service métier Client
+- [x] Créer les endpoints CRUD clients
+- [x] Implémenter la récupération de l'historique des plaintes
+- [x] Ajouter la recherche et filtrage de clients
+
+## Phase 6 : Backend - API Gestion des Plaintes
+- [x] Créer le repository Plainte
+- [x] Développer le service métier Plainte
+- [x] Créer les endpoints de création de plainte
+- [x] Implémenter l'assignation des plaintes (auto/manuelle)
+- [x] Développer la gestion des statuts
+- [x] Ajouter la gestion des commentaires et pièces jointes
+- [x] Implémenter la recherche et filtrage avancés
+
+## Phase 7 : Backend - Système SLA
+- [x] Créer le modèle SLA par catégorie
+- [x] Développer le calcul automatique des délais
+- [x] Implémenter le système d'alertes SLA
+- [x] Créer le mécanisme d'escalade automatique
+- [x] Ajouter les endpoints de gestion SLA
+
+## Phase 8 : Backend - Notifications
+- [x] Créer le système de notification interne
+- [x] Implémenter les notifications d'assignation
+- [x] Développer les alertes de dépassement SLA
+- [x] Ajouter les notifications de résolution
+- [x] Créer les endpoints de récupération des notifications
+
+## Phase 9 : Backend - Statistiques & Dashboard
+- [x] Développer les statistiques globales (total plaintes)
+- [x] Créer les statistiques par statut
+- [x] Calculer le temps moyen de résolution
+- [x] Implémenter les statistiques par agent
+- [x] Développer les statistiques par catégorie
+- [x] Créer les endpoints de dashboard
 Phase 10 : Frontend - Configuration & Architecture
  Configurer Next.js avec TypeScript
  Configurer TailwindCSS (ou CSS modules)
